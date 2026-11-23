@@ -1,27 +1,27 @@
 {
- "generated_for": "2026-11-14",
+ "generated_for": "2026-11-21",
  "primary_app": "com.moveinsync.ets",
  "apps": [
   {
    "id": "com.moveinsync.ets",
    "name": "MoveInSync (Employee)",
    "role": "own",
-   "written_12m": 2774,
-   "written_avg_12m": 3.8392213410237925,
-   "written_neg_12m": 0.27108868060562363,
-   "reply_rate_12m": 0.01802451333813987,
-   "score": 4.64471,
-   "ratings": 116204,
+   "written_12m": 2770,
+   "written_avg_12m": 3.8462093862815885,
+   "written_neg_12m": 0.2696750902527076,
+   "reply_rate_12m": 0.017328519855595668,
+   "score": 4.6436677,
+   "ratings": 116391,
    "histogram": [
-    7374,
-    838,
-    1180,
-    6907,
-    99899
+    7416,
+    852,
+    1164,
+    6917,
+    100038
    ],
-   "installs": 3278596,
-   "version": "12.21.0",
-   "snapshot_date": "2026-11-16"
+   "installs": 3293434,
+   "version": "12.22.0",
+   "snapshot_date": "2026-11-23"
   },
   {
    "id": "com.moveinsync.driver.lite",
@@ -31,39 +31,39 @@
    "written_avg_12m": 3.0952380952380953,
    "written_neg_12m": 0.42857142857142855,
    "reply_rate_12m": 0.0,
-   "score": 4.254902,
-   "ratings": 720,
+   "score": 4.25,
+   "ratings": 722,
    "histogram": [
-    84,
+    86,
     28,
     28,
-    56,
-    521
+    50,
+    526
    ],
-   "installs": 148562,
+   "installs": 150756,
    "version": "Varies with device",
-   "snapshot_date": "2026-11-16"
+   "snapshot_date": "2026-11-23"
   },
   {
    "id": "com.moveinsync.driver.dco",
    "name": "MoveInSync Driver Partner",
    "role": "own",
-   "written_12m": 7,
-   "written_avg_12m": 2.142857142857143,
-   "written_neg_12m": 0.7142857142857143,
+   "written_12m": 8,
+   "written_avg_12m": 2.0,
+   "written_neg_12m": 0.75,
    "reply_rate_12m": 0.0,
-   "score": 3.676923,
-   "ratings": 65,
+   "score": 3.6515152,
+   "ratings": 66,
    "histogram": [
-    18,
+    19,
     1,
     3,
-    5,
-    38
+    4,
+    39
    ],
-   "installs": 24047,
+   "installs": 24792,
    "version": "Varies with device",
-   "snapshot_date": "2026-11-16"
+   "snapshot_date": "2026-11-23"
   },
   {
    "id": "field.moveinsync.ets",
@@ -82,9 +82,9 @@
     0,
     19
    ],
-   "installs": 7189,
+   "installs": 7341,
    "version": "1.0.93",
-   "snapshot_date": "2026-11-16"
+   "snapshot_date": "2026-11-23"
   },
   {
    "id": "in.mtap.iincube.safetrax.commuter",
@@ -94,55 +94,55 @@
    "written_avg_12m": 2.9174311926605503,
    "written_neg_12m": 0.5045871559633027,
    "reply_rate_12m": 0.981651376146789,
-   "score": 4.713339,
-   "ratings": 24261,
+   "score": 4.7187757,
+   "ratings": 24295,
    "histogram": [
-    934,
+    924,
     170,
     341,
-    2019,
-    20792
+    1938,
+    20918
    ],
-   "installs": 540965,
+   "installs": 542940,
    "version": "2.1.74",
-   "snapshot_date": "2026-11-16"
+   "snapshot_date": "2026-11-23"
   },
   {
    "id": "com.nivaata.routematic.tripsheet",
    "name": "Routematic",
    "role": "competitor",
-   "written_12m": 156,
-   "written_avg_12m": 3.8974358974358974,
-   "written_neg_12m": 0.2564102564102564,
+   "written_12m": 161,
+   "written_avg_12m": 3.875776397515528,
+   "written_neg_12m": 0.2608695652173913,
    "reply_rate_12m": 0.0,
-   "score": 4.5376077,
-   "ratings": 8122,
+   "score": 4.5349693,
+   "ratings": 8145,
    "histogram": [
-    630,
-    140,
-    280,
-    250,
-    6819
+    649,
+    129,
+    279,
+    239,
+    6845
    ],
-   "installs": 516334,
+   "installs": 519261,
    "version": "6.3.20.1",
-   "snapshot_date": "2026-11-16"
+   "snapshot_date": "2026-11-23"
   }
  ],
  "recent": {
   "window_days": 90,
-  "reviews": 666,
-  "negative": 183,
-  "avg": 3.84984984984985,
-  "prev_avg": 3.7562814070351758,
-  "neg_share": 0.2747747747747748,
-  "prev_neg_share": 0.29020100502512564,
-  "unclassified_share": 0.2185792349726776,
+  "reviews": 640,
+  "negative": 175,
+  "avg": 3.85625,
+  "prev_avg": 3.754140127388535,
+  "neg_share": 0.2734375,
+  "prev_neg_share": 0.2917197452229299,
+  "unclassified_share": 0.22285714285714286,
   "stars_lost_by_owner": {
-   "app": 0.33463881636205395,
-   "service": 0.26218450826805917,
-   "product": 0.15382941688424717,
-   "unclassified": 0.24934725848563968
+   "app": 0.3542805100182149,
+   "service": 0.24567395264116576,
+   "product": 0.14458105646630234,
+   "unclassified": 0.25546448087431695
   },
   "themes": [
    {
@@ -150,11 +150,11 @@
     "label": "Crashes / won't open / blank screen",
     "owner": "app",
     "neg_reviews": 27,
-    "share_of_negative": 0.14754098360655737,
-    "prev_share": 0.10822510822510822,
-    "change_pts": 0.03931587538144915,
-    "stars_lost_share": 0.12358572671888597,
-    "avg_lift_if_fixed": 0.14214214214214213,
+    "share_of_negative": 0.15428571428571428,
+    "prev_share": 0.09170305676855896,
+    "change_pts": 0.06258265751715532,
+    "stars_lost_share": 0.12932604735883424,
+    "avg_lift_if_fixed": 0.14791666666666664,
     "quotes": [
      {
       "text": "There should be an option to directly search for seat number instead of using the map. There should be an option to set default floor in app and portal. Multiple times for multiple people, the seat number (booking shows but without desk allocation) gets removed for bookings which is a major bug",
@@ -164,17 +164,17 @@
       "thumbs": 2
      },
      {
+      "text": "application not working, while I am trying to open this app in my phone application will auto close instead of this app all applications work perfectly many time I reinstall this app and restart my phone change all settings and give all permission but don't know why this is happening.",
+      "score": 1,
+      "date": "2026-11-18",
+      "version": "12.22.0",
+      "thumbs": 1
+     },
+     {
       "text": "The app crashes every now and then. Not a great experience for me personally!",
       "score": 1,
       "date": "2026-11-04",
       "version": "12.21.0",
-      "thumbs": 0
-     },
-     {
-      "text": "worst app.. after logging in it asks for authentication.. by the time i open authenticator and come back to move in sync.. the app gets error and have to login from first.. this is happening for more than 10times and still i am. unable to open the app",
-      "score": 1,
-      "date": "2026-10-28",
-      "version": "12.20.0",
       "thumbs": 0
      }
     ]
@@ -183,12 +183,12 @@
     "id": "service_general",
     "label": "General service complaint (unspecific)",
     "owner": "service",
-    "neg_reviews": 20,
-    "share_of_negative": 0.1092896174863388,
-    "prev_share": 0.03463203463203463,
-    "change_pts": 0.07465758285430416,
-    "stars_lost_share": 0.10443864229765012,
-    "avg_lift_if_fixed": 0.12012012012012012,
+    "neg_reviews": 17,
+    "share_of_negative": 0.09714285714285714,
+    "prev_share": 0.048034934497816595,
+    "change_pts": 0.04910792264504055,
+    "stars_lost_share": 0.09289617486338798,
+    "avg_lift_if_fixed": 0.10625,
     "quotes": [
      {
       "text": "poor service no proper management no schedule adherence no interactive from management lot of negligence.....and many more negatives",
@@ -217,12 +217,12 @@
     "id": "tracking_eta",
     "label": "Live tracking / ETA inaccurate",
     "owner": "app",
-    "neg_reviews": 20,
-    "share_of_negative": 0.1092896174863388,
-    "prev_share": 0.09523809523809523,
-    "change_pts": 0.014051522248243561,
-    "stars_lost_share": 0.07267188859878154,
-    "avg_lift_if_fixed": 0.08358358358358357,
+    "neg_reviews": 19,
+    "share_of_negative": 0.10857142857142857,
+    "prev_share": 0.09170305676855896,
+    "change_pts": 0.01686837180286961,
+    "stars_lost_share": 0.07194899817850638,
+    "avg_lift_if_fixed": 0.08229166666666667,
     "quotes": [
      {
       "text": "There should be an option to directly search for seat number instead of using the map. There should be an option to set default floor in app and portal. Multiple times for multiple people, the seat number (booking shows but without desk allocation) gets removed for bookings which is a major bug",
@@ -232,17 +232,17 @@
       "thumbs": 2
      },
      {
+      "text": "The cab icon is somewhere else and the actual location of the cab is somewhere else. How are we supposed to track our ride like this?",
+      "score": 2,
+      "date": "2026-11-16",
+      "version": "12.22.0",
+      "thumbs": 0
+     },
+     {
       "text": "The app is too slow and is very slow to show the correct location and also the map face is really not good .. worst app to use",
       "score": 1,
       "date": "2026-10-24",
       "version": "12.20.0",
-      "thumbs": 0
-     },
-     {
-      "text": "ETA calculator very bad. not sure on what basis its done. google maps always shows 3x the time shown in moveinsync app. tnis app just acts as a booking tool and no use of showing car location and eta.",
-      "score": 1,
-      "date": "2026-10-08",
-      "version": "12.19.0",
       "thumbs": 0
      }
     ]
@@ -251,12 +251,12 @@
     "id": "support",
     "label": "Helpdesk / support unreachable",
     "owner": "service",
-    "neg_reviews": 18,
-    "share_of_negative": 0.09836065573770492,
-    "prev_share": 0.06926406926406926,
-    "change_pts": 0.029096586473635652,
-    "stars_lost_share": 0.06919060052219321,
-    "avg_lift_if_fixed": 0.07957957957957958,
+    "neg_reviews": 16,
+    "share_of_negative": 0.09142857142857143,
+    "prev_share": 0.07860262008733625,
+    "change_pts": 0.012825951341235181,
+    "stars_lost_share": 0.06693989071038252,
+    "avg_lift_if_fixed": 0.0765625,
     "quotes": [
      {
       "text": "The support team takes forever to get back to you. It's an absolutely deplorable app to use. To me it seems like the team just does not care",
@@ -282,15 +282,49 @@
     ]
    },
    {
+    "id": "login_otp",
+    "label": "Login / OTP not received",
+    "owner": "app",
+    "neg_reviews": 14,
+    "share_of_negative": 0.08,
+    "prev_share": 0.05240174672489083,
+    "change_pts": 0.027598253275109175,
+    "stars_lost_share": 0.06671220400728597,
+    "avg_lift_if_fixed": 0.07630208333333334,
+    "quotes": [
+     {
+      "text": "I have been trying to receive the OTP via email or phone number for the past 3 days, but I haven't received it.",
+      "score": 1,
+      "date": "2026-11-20",
+      "version": "12.22.0",
+      "thumbs": 0
+     },
+     {
+      "text": "not able to login. not getting otp on mobile text or whatsapp or email. how can i use it??",
+      "score": 1,
+      "date": "2026-11-18",
+      "version": NaN,
+      "thumbs": 0
+     },
+     {
+      "text": "not getting OTP or Mail OTP every useless App your developer or useless hire better person who knows how to build proper app",
+      "score": 1,
+      "date": "2026-10-13",
+      "version": "12.20.0",
+      "thumbs": 0
+     }
+    ]
+   },
+   {
     "id": "booking_flow",
     "label": "Booking / cancel / edit / no-show rules",
     "owner": "product",
-    "neg_reviews": 16,
-    "share_of_negative": 0.08743169398907104,
-    "prev_share": 0.12121212121212122,
-    "change_pts": -0.03378042722305018,
-    "stars_lost_share": 0.05483028720626632,
-    "avg_lift_if_fixed": 0.06306306306306306,
+    "neg_reviews": 15,
+    "share_of_negative": 0.08571428571428572,
+    "prev_share": 0.11790393013100436,
+    "change_pts": -0.03218964441671865,
+    "stars_lost_share": 0.05191256830601093,
+    "avg_lift_if_fixed": 0.059375,
     "quotes": [
      {
       "text": "worst corprate cab service app cab drivers marked you as no show without reaching to location and there help desk use less they only support them self",
@@ -316,49 +350,15 @@
     ]
    },
    {
-    "id": "login_otp",
-    "label": "Login / OTP not received",
-    "owner": "app",
-    "neg_reviews": 12,
-    "share_of_negative": 0.06557377049180328,
-    "prev_share": 0.06493506493506493,
-    "change_pts": 0.0006387055567383532,
-    "stars_lost_share": 0.053307223672758926,
-    "avg_lift_if_fixed": 0.06131131131131132,
-    "quotes": [
-     {
-      "text": "not getting OTP or Mail OTP every useless App your developer or useless hire better person who knows how to build proper app",
-      "score": 1,
-      "date": "2026-10-13",
-      "version": "12.20.0",
-      "thumbs": 0
-     },
-     {
-      "text": "The new feature and very annoying feature which you have introduced - when you click view otp , it pops up the seat belt safely first. Why do you ask for user input one more click . very annoying I should be able to see the otp in one click.",
-      "score": 2,
-      "date": "2026-10-09",
-      "version": "12.19.0",
-      "thumbs": 0
-     },
-     {
-      "text": "I try to login to this app but it's not sending any otp to login without login how we can use this app \ud83d\ude24\ud83d\ude24\ud83d\ude24 technical team please check once about this issue",
-      "score": 1,
-      "date": "2026-10-04",
-      "version": NaN,
-      "thumbs": 0
-     }
-    ]
-   },
-   {
     "id": "ux_redesign",
     "label": "New UI / update made it worse",
     "owner": "product",
-    "neg_reviews": 11,
-    "share_of_negative": 0.060109289617486336,
-    "prev_share": 0.08225108225108226,
-    "change_pts": -0.02214179263359592,
-    "stars_lost_share": 0.04264577893820713,
-    "avg_lift_if_fixed": 0.04904904904904905,
+    "neg_reviews": 10,
+    "share_of_negative": 0.05714285714285714,
+    "prev_share": 0.08733624454148471,
+    "change_pts": -0.03019338739862757,
+    "stars_lost_share": 0.0418943533697632,
+    "avg_lift_if_fixed": 0.04791666666666666,
     "quotes": [
      {
       "text": "dislike the new update. Bring the old version back. It was simple and minimalist.",
@@ -384,49 +384,15 @@
     ]
    },
    {
-    "id": "forced_prompts",
-    "label": "Forced ratings, pop-ups, notification spam, permissions",
-    "owner": "product",
-    "neg_reviews": 11,
-    "share_of_negative": 0.060109289617486336,
-    "prev_share": 0.047619047619047616,
-    "change_pts": 0.01249024199843872,
-    "stars_lost_share": 0.040687554395126196,
-    "avg_lift_if_fixed": 0.04679679679679679,
-    "quotes": [
-     {
-      "text": "I'm getting calling permission is disabled as per company policy",
-      "score": 1,
-      "date": "2026-08-19",
-      "version": "12.17.0",
-      "thumbs": 1
-     },
-     {
-      "text": "Every time it asks for permission for terms and conditions. several instances it won't allow booking. Last three days raising quarries to issue with booking shuttle for next week. Thousands of employees facing problems still no notification not response.",
-      "score": 1,
-      "date": "2026-10-27",
-      "version": "12.20.0",
-      "thumbs": 0
-     },
-     {
-      "text": "forcing me to give rating after every ride, so I came here to give you 1 star. because if I don't rate, I can't use the app as there is no skip option.",
-      "score": 1,
-      "date": "2026-10-08",
-      "version": "12.19.0",
-      "thumbs": 0
-     }
-    ]
-   },
-   {
     "id": "integrity_block",
     "label": "\"Not installed from Play Store\" lockout",
     "owner": "app",
     "neg_reviews": 8,
-    "share_of_negative": 0.04371584699453552,
-    "prev_share": 0.03463203463203463,
-    "change_pts": 0.009083812362500887,
-    "stars_lost_share": 0.03655352480417755,
-    "avg_lift_if_fixed": 0.042042042042042045,
+    "share_of_negative": 0.045714285714285714,
+    "prev_share": 0.034934497816593885,
+    "change_pts": 0.01077978789769183,
+    "stars_lost_share": 0.03825136612021858,
+    "avg_lift_if_fixed": 0.04375,
     "quotes": [
      {
       "text": "I have keep uninstalling and reinstalling multiple times in past 2 weeks",
@@ -452,16 +418,57 @@
     ]
    },
    {
+    "id": "forced_prompts",
+    "label": "Forced ratings, pop-ups, notification spam, permissions",
+    "owner": "product",
+    "neg_reviews": 10,
+    "share_of_negative": 0.05714285714285714,
+    "prev_share": 0.048034934497816595,
+    "change_pts": 0.009107922645040546,
+    "stars_lost_share": 0.03711293260473588,
+    "avg_lift_if_fixed": 0.04244791666666666,
+    "quotes": [
+     {
+      "text": "application not working, while I am trying to open this app in my phone application will auto close instead of this app all applications work perfectly many time I reinstall this app and restart my phone change all settings and give all permission but don't know why this is happening.",
+      "score": 1,
+      "date": "2026-11-18",
+      "version": "12.22.0",
+      "thumbs": 1
+     },
+     {
+      "text": "Every time it asks for permission for terms and conditions. several instances it won't allow booking. Last three days raising quarries to issue with booking shuttle for next week. Thousands of employees facing problems still no notification not response.",
+      "score": 1,
+      "date": "2026-10-27",
+      "version": "12.20.0",
+      "thumbs": 0
+     },
+     {
+      "text": "forcing me to give rating after every ride, so I came here to give you 1 star. because if I don't rate, I can't use the app as there is no skip option.",
+      "score": 1,
+      "date": "2026-10-08",
+      "version": "12.19.0",
+      "thumbs": 0
+     }
+    ]
+   },
+   {
     "id": "performance",
     "label": "Slow / loading / freezes",
     "owner": "app",
     "neg_reviews": 10,
-    "share_of_negative": 0.0546448087431694,
-    "prev_share": 0.06060606060606061,
-    "change_pts": -0.005961251862891211,
-    "stars_lost_share": 0.0324194952132289,
-    "avg_lift_if_fixed": 0.03728728728728729,
+    "share_of_negative": 0.05714285714285714,
+    "prev_share": 0.0611353711790393,
+    "change_pts": -0.003992514036182157,
+    "stars_lost_share": 0.03392531876138434,
+    "avg_lift_if_fixed": 0.038802083333333334,
     "quotes": [
+     {
+      "text": "very bad 43 days ofter payment pay 16 trips shortage i completed 36 trips but showing 20 trips bill was low total 12800 paid I ask acounts but data was chek 15 take time driver spend pocket money bill was stucked suffer every driver s i evernoth work trip shets but take time very worest",
+      "score": 1,
+      "date": "2026-11-17",
+      "version": "12.18.1",
+      "thumbs": 0
+     },
      {
       "text": "The support team takes forever to get back to you. It's an absolutely deplorable app to use. To me it seems like the team just does not care",
       "score": 1,
@@ -475,13 +482,6 @@
       "date": "2026-10-24",
       "version": "12.20.0",
       "thumbs": 0
-     },
-     {
-      "text": "Sometimes, the map gets stuck, which can cause delays. Please add an important feature where the timer starts at least 5 minutes before the driver arrives at my pickup location.",
-      "score": 1,
-      "date": "2026-09-16",
-      "version": NaN,
-      "thumbs": 0
      }
     ]
    },
@@ -489,12 +489,12 @@
     "id": "cab_delay",
     "label": "Cab late / not assigned / no-show by vendor",
     "owner": "service",
-    "neg_reviews": 10,
-    "share_of_negative": 0.0546448087431694,
-    "prev_share": 0.09956709956709957,
-    "change_pts": -0.04492229082393017,
-    "stars_lost_share": 0.03176675369886858,
-    "avg_lift_if_fixed": 0.03653653653653653,
+    "neg_reviews": 9,
+    "share_of_negative": 0.05142857142857143,
+    "prev_share": 0.1091703056768559,
+    "change_pts": -0.05774173424828447,
+    "stars_lost_share": 0.03187613843351548,
+    "avg_lift_if_fixed": 0.03645833333333333,
     "quotes": [
      {
       "text": "There should be an option to directly search for seat number instead of using the map. There should be an option to set default floor in app and portal. Multiple times for multiple people, the seat number (booking shows but without desk allocation) gets removed for bookings which is a major bug",
@@ -504,17 +504,17 @@
       "thumbs": 2
      },
      {
+      "text": "bookings done via app are lost. u realize this very late as there is no notification",
+      "score": 2,
+      "date": "2026-11-16",
+      "version": "12.21.0",
+      "thumbs": 0
+     },
+     {
       "text": "Worst Application Ever saw.. I have been waiting for 3 hours but the cab driver didn't respond My ride got cancelled 3 times and their customer services are even worse we cannot call them and didn't get any help yet",
       "score": 1,
       "date": "2026-10-27",
       "version": "12.20.0",
-      "thumbs": 0
-     },
-     {
-      "text": "Taytay-Five Neo 615pm sched is always late! Always more than an hour late!",
-      "score": 1,
-      "date": "2026-09-21",
-      "version": "12.18.1",
       "thumbs": 0
      }
     ]
@@ -523,12 +523,12 @@
     "id": "routing_pooling",
     "label": "Long routes / bad pooling",
     "owner": "service",
-    "neg_reviews": 8,
-    "share_of_negative": 0.04371584699453552,
-    "prev_share": 0.047619047619047616,
-    "change_pts": -0.0039032006245120973,
-    "stars_lost_share": 0.026544821583986078,
-    "avg_lift_if_fixed": 0.030530530530530533,
+    "neg_reviews": 7,
+    "share_of_negative": 0.04,
+    "prev_share": 0.048034934497816595,
+    "change_pts": -0.008034934497816594,
+    "stars_lost_share": 0.02504553734061931,
+    "avg_lift_if_fixed": 0.028645833333333336,
     "quotes": [
      {
       "text": "When trying to reach helpdesk, the line disconnects. Cab ETA keeps changing and the worst part is routing & pickup timings, spending over 2 hours to reach office with in Gurugram",
@@ -550,12 +550,12 @@
     "id": "safety",
     "label": "Safety concern",
     "owner": "service",
-    "neg_reviews": 5,
-    "share_of_negative": 0.0273224043715847,
-    "prev_share": 0.025974025974025976,
-    "change_pts": 0.0013483783975587228,
-    "stars_lost_share": 0.016753698868581374,
-    "avg_lift_if_fixed": 0.01926926926926927,
+    "neg_reviews": 4,
+    "share_of_negative": 0.022857142857142857,
+    "prev_share": 0.026200873362445413,
+    "change_pts": -0.0033437305053025564,
+    "stars_lost_share": 0.014799635701275043,
+    "avg_lift_if_fixed": 0.016927083333333332,
     "quotes": [
      {
       "text": "pathetic service, today a cab driver ran without picking me up and a girl. Think of women safety if drivers are doing this to us. There's no resolution if someone does something like this.",
@@ -581,49 +581,15 @@
     ]
    },
    {
-    "id": "no_feedback_channel",
-    "label": "No in-app way to give feedback / complaints ignored",
-    "owner": "product",
-    "neg_reviews": 5,
-    "share_of_negative": 0.0273224043715847,
-    "prev_share": 0.012987012987012988,
-    "change_pts": 0.01433539138457171,
-    "stars_lost_share": 0.015665796344647518,
-    "avg_lift_if_fixed": 0.018018018018018018,
-    "quotes": [
-     {
-      "text": "You can't even write in built in feedback text box. full of bugs.",
-      "score": 1,
-      "date": "2026-09-25",
-      "version": "12.19.0",
-      "thumbs": 0
-     },
-     {
-      "text": "worst app. no feedback link. message comes wrongly before the vehicle arrives or reaches destination",
-      "score": 1,
-      "date": "2026-09-04",
-      "version": "12.17.0",
-      "thumbs": 0
-     },
-     {
-      "text": "location and its root is accurate many times, hangs for unknown reasons, no feedback option to feedback about the app, it has a lot of sleeping defects, if it's not improved the app will reach the end of life soon.",
-      "score": 1,
-      "date": "2026-08-26",
-      "version": "12.17.0",
-      "thumbs": 0
-     }
-    ]
-   },
-   {
     "id": "driver_behavior",
     "label": "Driver behaviour",
     "owner": "service",
     "neg_reviews": 4,
-    "share_of_negative": 0.02185792349726776,
-    "prev_share": 0.004329004329004329,
-    "change_pts": 0.01752891916826343,
-    "stars_lost_share": 0.013489991296779807,
-    "avg_lift_if_fixed": 0.015515515515515515,
+    "share_of_negative": 0.022857142857142857,
+    "prev_share": 0.004366812227074236,
+    "change_pts": 0.01849033063006862,
+    "stars_lost_share": 0.014116575591985427,
+    "avg_lift_if_fixed": 0.01614583333333333,
     "quotes": [
      {
       "text": "Poor service with rude drivers that deviate from route because \"I don't tell them\" where to go even though the trip states how the route will go. Experienced the most racist ride which ended with me getting off very far from where I stay as the driver wanted to go drop his unauthorized friend. I got robbed reported the natter but they just don't care, just keep deleting my reviews.",
@@ -649,15 +615,49 @@
     ]
    },
    {
+    "id": "no_feedback_channel",
+    "label": "No in-app way to give feedback / complaints ignored",
+    "owner": "product",
+    "neg_reviews": 4,
+    "share_of_negative": 0.022857142857142857,
+    "prev_share": 0.017467248908296942,
+    "change_pts": 0.005389893948845915,
+    "stars_lost_share": 0.01366120218579235,
+    "avg_lift_if_fixed": 0.015625,
+    "quotes": [
+     {
+      "text": "You can't even write in built in feedback text box. full of bugs.",
+      "score": 1,
+      "date": "2026-09-25",
+      "version": "12.19.0",
+      "thumbs": 0
+     },
+     {
+      "text": "worst app. no feedback link. message comes wrongly before the vehicle arrives or reaches destination",
+      "score": 1,
+      "date": "2026-09-04",
+      "version": "12.17.0",
+      "thumbs": 0
+     },
+     {
+      "text": "location and its root is accurate many times, hangs for unknown reasons, no feedback option to feedback about the app, it has a lot of sleeping defects, if it's not improved the app will reach the end of life soon.",
+      "score": 1,
+      "date": "2026-08-26",
+      "version": "12.17.0",
+      "thumbs": 0
+     }
+    ]
+   },
+   {
     "id": "session_logout",
     "label": "Forced logouts / session expired",
     "owner": "app",
     "neg_reviews": 3,
-    "share_of_negative": 0.01639344262295082,
-    "prev_share": 0.025974025974025976,
-    "change_pts": -0.009580583351075155,
-    "stars_lost_share": 0.010443864229765013,
-    "avg_lift_if_fixed": 0.012012012012012012,
+    "share_of_negative": 0.017142857142857144,
+    "prev_share": 0.026200873362445413,
+    "change_pts": -0.00905801621958827,
+    "stars_lost_share": 0.01092896174863388,
+    "avg_lift_if_fixed": 0.0125,
     "quotes": [
      {
       "text": "Poor service with rude drivers that deviate from route because \"I don't tell them\" where to go even though the trip states how the route will go. Experienced the most racist ride which ended with me getting off very far from where I stay as the driver wanted to go drop his unauthorized friend. I got robbed reported the natter but they just don't care, just keep deleting my reviews.",
@@ -679,20 +679,13 @@
     "id": "driver_contact",
     "label": "Calling / chatting with driver",
     "owner": "app",
-    "neg_reviews": 3,
-    "share_of_negative": 0.01639344262295082,
-    "prev_share": 0.008658008658008658,
-    "change_pts": 0.0077354339649421625,
-    "stars_lost_share": 0.005657093124456048,
-    "avg_lift_if_fixed": 0.0065065065065065065,
+    "neg_reviews": 2,
+    "share_of_negative": 0.011428571428571429,
+    "prev_share": 0.008733624454148471,
+    "change_pts": 0.0026949469744229574,
+    "stars_lost_share": 0.003187613843351548,
+    "avg_lift_if_fixed": 0.003645833333333333,
     "quotes": [
-     {
-      "text": "I'm getting calling permission is disabled as per company policy",
-      "score": 1,
-      "date": "2026-08-19",
-      "version": "12.17.0",
-      "thumbs": 1
-     },
      {
       "text": "mobile number is not visible once cab is booked, I can not see latest notification, since seems like notification stack full and never notification can not be shown. for every button click it is asking for policy acceptance, which is very unprofessional. overall user experience is very bad. many bugs and a lot of improvement required. completely unhappy with incorrect app functioning",
       "score": 1,
@@ -706,30 +699,30 @@
  },
  "half_year": {
   "window_days": 180,
-  "reviews": 1462,
-  "negative": 414,
-  "avg": 3.79890560875513,
-  "prev_avg": 3.891640866873065,
-  "neg_share": 0.28317373461012313,
-  "prev_neg_share": 0.2561919504643963,
-  "unclassified_share": 0.2536231884057971,
+  "reviews": 1425,
+  "negative": 404,
+  "avg": 3.8,
+  "prev_avg": 3.899848254931715,
+  "neg_share": 0.28350877192982454,
+  "prev_neg_share": 0.2534142640364188,
+  "unclassified_share": 0.25742574257425743,
   "stars_lost_by_owner": {
-   "app": 0.31957099468488986,
-   "product": 0.17720197418375094,
-   "service": 0.2253227031131359,
-   "unclassified": 0.27790432801822323
+   "app": 0.31267056530214427,
+   "product": 0.17407407407407405,
+   "service": 0.23079922027290448,
+   "unclassified": 0.2824561403508772
   },
   "themes": [
    {
     "id": "crash_wont_open",
     "label": "Crashes / won't open / blank screen",
     "owner": "app",
-    "neg_reviews": 52,
-    "share_of_negative": 0.12560386473429952,
-    "prev_share": 0.1148036253776435,
-    "change_pts": 0.010800239356656013,
-    "stars_lost_share": 0.10250569476082004,
-    "avg_lift_if_fixed": 0.12311901504787962,
+    "neg_reviews": 48,
+    "share_of_negative": 0.1188118811881188,
+    "prev_share": 0.11676646706586827,
+    "change_pts": 0.0020454141222505384,
+    "stars_lost_share": 0.09532163742690059,
+    "avg_lift_if_fixed": 0.1143859649122807,
     "quotes": [
      {
       "text": "There should be an option to directly search for seat number instead of using the map. There should be an option to set default floor in app and portal. Multiple times for multiple people, the seat number (booking shows but without desk allocation) gets removed for bookings which is a major bug",
@@ -739,17 +732,17 @@
       "thumbs": 2
      },
      {
+      "text": "application not working, while I am trying to open this app in my phone application will auto close instead of this app all applications work perfectly many time I reinstall this app and restart my phone change all settings and give all permission but don't know why this is happening.",
+      "score": 1,
+      "date": "2026-11-18",
+      "version": "12.22.0",
+      "thumbs": 1
+     },
+     {
       "text": "Eventhough my cab well within 4 hours of booking timing and my trip started, it shows error and cant track cab location. needs fix asap",
       "score": 1,
       "date": "2026-06-22",
       "version": "12.14.0",
-      "thumbs": 1
-     },
-     {
-      "text": "This app doesn't work properly. it always shows 'SESSION EXPIRED. YOU ARE UNAUTHORISED. going back in 2seconds'. No location is suggested in the search.",
-      "score": 1,
-      "date": "2026-06-11",
-      "version": "12.13.1",
       "thumbs": 1
      }
     ]
@@ -758,12 +751,12 @@
     "id": "booking_flow",
     "label": "Booking / cancel / edit / no-show rules",
     "owner": "product",
-    "neg_reviews": 44,
-    "share_of_negative": 0.10628019323671498,
-    "prev_share": 0.08459214501510574,
-    "change_pts": 0.021688048221609232,
-    "stars_lost_share": 0.06947608200455581,
-    "avg_lift_if_fixed": 0.08344733242134063,
+    "neg_reviews": 42,
+    "share_of_negative": 0.10396039603960396,
+    "prev_share": 0.08083832335329341,
+    "change_pts": 0.023122072686310544,
+    "stars_lost_share": 0.06783625730994151,
+    "avg_lift_if_fixed": 0.08140350877192983,
     "quotes": [
      {
       "text": "does not let you book a bus if location accuracy is off. why do you need location accuracy? are you going to bring the bus to my house? well it does not even let you scan QR code now without location accuracy. thanks guys. any more ways you can make your app more useless?",
@@ -773,52 +766,18 @@
       "thumbs": 1
      },
      {
-      "text": "I am on a waitlisted status. There were no vacant seats and I want to cancel my booking for me to change it to another schedule however I cannot change or cancel it for some reason!",
-      "score": 1,
-      "date": "2026-05-21",
-      "version": "12.11.1",
-      "thumbs": 1
-     },
-     {
       "text": "worst corprate cab service app cab drivers marked you as no show without reaching to location and there help desk use less they only support them self",
       "score": 1,
       "date": "2026-11-05",
       "version": NaN,
       "thumbs": 0
-     }
-    ]
-   },
-   {
-    "id": "tracking_eta",
-    "label": "Live tracking / ETA inaccurate",
-    "owner": "app",
-    "neg_reviews": 42,
-    "share_of_negative": 0.10144927536231885,
-    "prev_share": 0.0755287009063444,
-    "change_pts": 0.02592057445597444,
-    "stars_lost_share": 0.0671032649962035,
-    "avg_lift_if_fixed": 0.08059735522115824,
-    "quotes": [
-     {
-      "text": "The GPS tracking system is very slow, and the pickup and drop timings are frequently incorrect. Additionally, the live location of other users is often not visible. Due to these issues, we are unable to determine the correct vehicle location, which is causing inconvenience. Kindly investigate and resolve these issues as soon as possible.",
-      "score": 1,
-      "date": "2026-07-01",
-      "version": "12.14.1",
-      "thumbs": 3
      },
      {
-      "text": "There should be an option to directly search for seat number instead of using the map. There should be an option to set default floor in app and portal. Multiple times for multiple people, the seat number (booking shows but without desk allocation) gets removed for bookings which is a major bug",
+      "text": "they display the address to the driver however the driver would only get the authority to see the pin location. Because few of the drivers are very rude towards the passanger",
       "score": 1,
-      "date": "2026-08-31",
-      "version": "12.18.0",
-      "thumbs": 2
-     },
-     {
-      "text": "when we have zoomed in the map to track a vehicle what's the necessity to zoom out and show the ETA",
-      "score": 2,
-      "date": "2026-08-03",
-      "version": "12.16.0",
-      "thumbs": 1
+      "date": "2026-11-04",
+      "version": "12.20.0",
+      "thumbs": 0
      }
     ]
    },
@@ -827,11 +786,11 @@
     "label": "General service complaint (unspecific)",
     "owner": "service",
     "neg_reviews": 28,
-    "share_of_negative": 0.06763285024154589,
-    "prev_share": 0.06948640483383686,
-    "change_pts": -0.0018535545922909735,
-    "stars_lost_share": 0.06435079726651481,
-    "avg_lift_if_fixed": 0.07729138166894665,
+    "share_of_negative": 0.06930693069306931,
+    "prev_share": 0.0688622754491018,
+    "change_pts": 0.000444655243967515,
+    "stars_lost_share": 0.06608187134502924,
+    "avg_lift_if_fixed": 0.07929824561403509,
     "quotes": [
      {
       "text": "Complaint Regarding Pathetic Transport Service I would like to raise a complaint regarding the pathetic transport service provided today.",
@@ -857,15 +816,49 @@
     ]
    },
    {
+    "id": "tracking_eta",
+    "label": "Live tracking / ETA inaccurate",
+    "owner": "app",
+    "neg_reviews": 40,
+    "share_of_negative": 0.09900990099009901,
+    "prev_share": 0.07784431137724551,
+    "change_pts": 0.021165589612853503,
+    "stars_lost_share": 0.06569200779727095,
+    "avg_lift_if_fixed": 0.07883040935672515,
+    "quotes": [
+     {
+      "text": "The GPS tracking system is very slow, and the pickup and drop timings are frequently incorrect. Additionally, the live location of other users is often not visible. Due to these issues, we are unable to determine the correct vehicle location, which is causing inconvenience. Kindly investigate and resolve these issues as soon as possible.",
+      "score": 1,
+      "date": "2026-07-01",
+      "version": "12.14.1",
+      "thumbs": 3
+     },
+     {
+      "text": "There should be an option to directly search for seat number instead of using the map. There should be an option to set default floor in app and portal. Multiple times for multiple people, the seat number (booking shows but without desk allocation) gets removed for bookings which is a major bug",
+      "score": 1,
+      "date": "2026-08-31",
+      "version": "12.18.0",
+      "thumbs": 2
+     },
+     {
+      "text": "when we have zoomed in the map to track a vehicle what's the necessity to zoom out and show the ETA",
+      "score": 2,
+      "date": "2026-08-03",
+      "version": "12.16.0",
+      "thumbs": 1
+     }
+    ]
+   },
+   {
     "id": "support",
     "label": "Helpdesk / support unreachable",
     "owner": "service",
     "neg_reviews": 34,
-    "share_of_negative": 0.0821256038647343,
-    "prev_share": 0.08157099697885196,
-    "change_pts": 0.0005546068858823389,
-    "stars_lost_share": 0.0554290053151101,
-    "avg_lift_if_fixed": 0.06657546739626084,
+    "share_of_negative": 0.08415841584158416,
+    "prev_share": 0.07784431137724551,
+    "change_pts": 0.006314104464338652,
+    "stars_lost_share": 0.05692007797270956,
+    "avg_lift_if_fixed": 0.06830409356725146,
     "quotes": [
      {
       "text": "Not worth it - worst ever employee complaints are ignoring by transportation & Cab owners worst facilities.",
@@ -891,49 +884,15 @@
     ]
    },
    {
-    "id": "ux_redesign",
-    "label": "New UI / update made it worse",
-    "owner": "product",
-    "neg_reviews": 30,
-    "share_of_negative": 0.07246376811594203,
-    "prev_share": 0.06042296072507553,
-    "change_pts": 0.0120408073908665,
-    "stars_lost_share": 0.05495444191343963,
-    "avg_lift_if_fixed": 0.06600547195622435,
-    "quotes": [
-     {
-      "text": "dislike the new update. Bring the old version back. It was simple and minimalist.",
-      "score": 1,
-      "date": "2026-10-08",
-      "version": "12.19.0",
-      "thumbs": 1
-     },
-     {
-      "text": "the new update looks confusing including the font color of \"logout\" is red like the font color of \"cancel\" Also the \"book\" tab became smaller",
-      "score": 2,
-      "date": "2026-07-15",
-      "version": NaN,
-      "thumbs": 1
-     },
-     {
-      "text": "The new feature and very annoying feature which you have introduced - when you click view otp , it pops up the seat belt safely first. Why do you ask for user input one more click . very annoying I should be able to see the otp in one click.",
-      "score": 2,
-      "date": "2026-10-09",
-      "version": "12.19.0",
-      "thumbs": 0
-     }
-    ]
-   },
-   {
     "id": "cab_delay",
     "label": "Cab late / not assigned / no-show by vendor",
     "owner": "service",
-    "neg_reviews": 33,
-    "share_of_negative": 0.07971014492753623,
-    "prev_share": 0.0634441087613293,
-    "change_pts": 0.01626603616620692,
-    "stars_lost_share": 0.05296127562642369,
-    "avg_lift_if_fixed": 0.06361149110807114,
+    "neg_reviews": 34,
+    "share_of_negative": 0.08415841584158416,
+    "prev_share": 0.06287425149700598,
+    "change_pts": 0.02128416434457818,
+    "stars_lost_share": 0.056140350877192984,
+    "avg_lift_if_fixed": 0.06736842105263158,
     "quotes": [
      {
       "text": "The GPS tracking system is very slow, and the pickup and drop timings are frequently incorrect. Additionally, the live location of other users is often not visible. Due to these issues, we are unable to determine the correct vehicle location, which is causing inconvenience. Kindly investigate and resolve these issues as soon as possible.",
@@ -959,15 +918,49 @@
     ]
    },
    {
+    "id": "ux_redesign",
+    "label": "New UI / update made it worse",
+    "owner": "product",
+    "neg_reviews": 30,
+    "share_of_negative": 0.07425742574257425,
+    "prev_share": 0.05688622754491018,
+    "change_pts": 0.017371198197664077,
+    "stars_lost_share": 0.055555555555555546,
+    "avg_lift_if_fixed": 0.06666666666666665,
+    "quotes": [
+     {
+      "text": "dislike the new update. Bring the old version back. It was simple and minimalist.",
+      "score": 1,
+      "date": "2026-10-08",
+      "version": "12.19.0",
+      "thumbs": 1
+     },
+     {
+      "text": "the new update looks confusing including the font color of \"logout\" is red like the font color of \"cancel\" Also the \"book\" tab became smaller",
+      "score": 2,
+      "date": "2026-07-15",
+      "version": NaN,
+      "thumbs": 1
+     },
+     {
+      "text": "The new feature and very annoying feature which you have introduced - when you click view otp , it pops up the seat belt safely first. Why do you ask for user input one more click . very annoying I should be able to see the otp in one click.",
+      "score": 2,
+      "date": "2026-10-09",
+      "version": "12.19.0",
+      "thumbs": 0
+     }
+    ]
+   },
+   {
     "id": "login_otp",
     "label": "Login / OTP not received",
     "owner": "app",
-    "neg_reviews": 27,
-    "share_of_negative": 0.06521739130434782,
-    "prev_share": 0.1027190332326284,
-    "change_pts": -0.03750164192828058,
-    "stars_lost_share": 0.050018982536066826,
-    "avg_lift_if_fixed": 0.06007751937984497,
+    "neg_reviews": 26,
+    "share_of_negative": 0.06435643564356436,
+    "prev_share": 0.10479041916167664,
+    "change_pts": -0.04043398351811228,
+    "stars_lost_share": 0.050194931773879146,
+    "avg_lift_if_fixed": 0.06023391812865498,
     "quotes": [
      {
       "text": "wasted app email otp system don't work everyday have to login via otp don't know why and how created this application. so frustrating to use this app",
@@ -984,44 +977,10 @@
       "thumbs": 1
      },
      {
-      "text": "not getting OTP or Mail OTP every useless App your developer or useless hire better person who knows how to build proper app",
+      "text": "I have been trying to receive the OTP via email or phone number for the past 3 days, but I haven't received it.",
       "score": 1,
-      "date": "2026-10-13",
-      "version": "12.20.0",
-      "thumbs": 0
-     }
-    ]
-   },
-   {
-    "id": "forced_prompts",
-    "label": "Forced ratings, pop-ups, notification spam, permissions",
-    "owner": "product",
-    "neg_reviews": 22,
-    "share_of_negative": 0.05314009661835749,
-    "prev_share": 0.045317220543806644,
-    "change_pts": 0.007822876074550844,
-    "stars_lost_share": 0.039673500379650714,
-    "avg_lift_if_fixed": 0.047651618787049696,
-    "quotes": [
-     {
-      "text": "I'm getting calling permission is disabled as per company policy",
-      "score": 1,
-      "date": "2026-08-19",
-      "version": "12.17.0",
-      "thumbs": 1
-     },
-     {
-      "text": "I am forced to rate every trip which is twice a day. There should be an option to skip the step",
-      "score": 1,
-      "date": "2026-05-19",
-      "version": "12.12.2",
-      "thumbs": 1
-     },
-     {
-      "text": "Every time it asks for permission for terms and conditions. several instances it won't allow booking. Last three days raising quarries to issue with booking shuttle for next week. Thousands of employees facing problems still no notification not response.",
-      "score": 1,
-      "date": "2026-10-27",
-      "version": "12.20.0",
+      "date": "2026-11-20",
+      "version": "12.22.0",
       "thumbs": 0
      }
     ]
@@ -1031,11 +990,11 @@
     "label": "Slow / loading / freezes",
     "owner": "app",
     "neg_reviews": 24,
-    "share_of_negative": 0.057971014492753624,
-    "prev_share": 0.054380664652567974,
-    "change_pts": 0.00359034984018565,
-    "stars_lost_share": 0.03938876233864844,
-    "avg_lift_if_fixed": 0.04730962152302782,
+    "share_of_negative": 0.0594059405940594,
+    "prev_share": 0.05389221556886228,
+    "change_pts": 0.005513725025197126,
+    "stars_lost_share": 0.04161793372319689,
+    "avg_lift_if_fixed": 0.04994152046783626,
     "quotes": [
      {
       "text": "The GPS tracking system is very slow, and the pickup and drop timings are frequently incorrect. Additionally, the live location of other users is often not visible. Due to these issues, we are unable to determine the correct vehicle location, which is causing inconvenience. Kindly investigate and resolve these issues as soon as possible.",
@@ -1052,10 +1011,10 @@
       "thumbs": 1
      },
      {
-      "text": "The support team takes forever to get back to you. It's an absolutely deplorable app to use. To me it seems like the team just does not care",
+      "text": "very bad 43 days ofter payment pay 16 trips shortage i completed 36 trips but showing 20 trips bill was low total 12800 paid I ask acounts but data was chek 15 take time driver spend pocket money bill was stucked suffer every driver s i evernoth work trip shets but take time very worest",
       "score": 1,
-      "date": "2026-11-09",
-      "version": "12.21.0",
+      "date": "2026-11-17",
+      "version": "12.18.1",
       "thumbs": 0
      }
     ]
@@ -1065,11 +1024,11 @@
     "label": "\"Not installed from Play Store\" lockout",
     "owner": "app",
     "neg_reviews": 16,
-    "share_of_negative": 0.03864734299516908,
-    "prev_share": 0.006042296072507553,
-    "change_pts": 0.03260504692266153,
-    "stars_lost_share": 0.037015945330296125,
-    "avg_lift_if_fixed": 0.04445964432284542,
+    "share_of_negative": 0.039603960396039604,
+    "prev_share": 0.005988023952095809,
+    "change_pts": 0.0336159364439438,
+    "stars_lost_share": 0.038011695906432746,
+    "avg_lift_if_fixed": 0.0456140350877193,
     "quotes": [
      {
       "text": "again and again it's getting stopped.. showing that it can't open as it is not downloaded from playstore. in last 3 weeks I uninstall an installed it for 10 times due to the same error",
@@ -1095,15 +1054,49 @@
     ]
    },
    {
+    "id": "forced_prompts",
+    "label": "Forced ratings, pop-ups, notification spam, permissions",
+    "owner": "product",
+    "neg_reviews": 21,
+    "share_of_negative": 0.05198019801980198,
+    "prev_share": 0.05089820359281437,
+    "change_pts": 0.0010819944269876078,
+    "stars_lost_share": 0.03723196881091618,
+    "avg_lift_if_fixed": 0.044678362573099414,
+    "quotes": [
+     {
+      "text": "application not working, while I am trying to open this app in my phone application will auto close instead of this app all applications work perfectly many time I reinstall this app and restart my phone change all settings and give all permission but don't know why this is happening.",
+      "score": 1,
+      "date": "2026-11-18",
+      "version": "12.22.0",
+      "thumbs": 1
+     },
+     {
+      "text": "I'm getting calling permission is disabled as per company policy",
+      "score": 1,
+      "date": "2026-08-19",
+      "version": "12.17.0",
+      "thumbs": 1
+     },
+     {
+      "text": "Every time it asks for permission for terms and conditions. several instances it won't allow booking. Last three days raising quarries to issue with booking shuttle for next week. Thousands of employees facing problems still no notification not response.",
+      "score": 1,
+      "date": "2026-10-27",
+      "version": "12.20.0",
+      "thumbs": 0
+     }
+    ]
+   },
+   {
     "id": "routing_pooling",
     "label": "Long routes / bad pooling",
     "owner": "service",
-    "neg_reviews": 19,
-    "share_of_negative": 0.04589371980676329,
-    "prev_share": 0.030211480362537766,
-    "change_pts": 0.01568223944422552,
-    "stars_lost_share": 0.03179574791192103,
-    "avg_lift_if_fixed": 0.03818969448244414,
+    "neg_reviews": 18,
+    "share_of_negative": 0.04455445544554455,
+    "prev_share": 0.029940119760479042,
+    "change_pts": 0.01461433568506551,
+    "stars_lost_share": 0.031481481481481485,
+    "avg_lift_if_fixed": 0.03777777777777778,
     "quotes": [
      {
       "text": "When trying to reach helpdesk, the line disconnects. Cab ETA keeps changing and the worst part is routing & pickup timings, spending over 2 hours to reach office with in Gurugram",
@@ -1133,11 +1126,11 @@
     "label": "Forced logouts / session expired",
     "owner": "app",
     "neg_reviews": 9,
-    "share_of_negative": 0.021739130434782608,
-    "prev_share": 0.027190332326283987,
-    "change_pts": -0.005451201891501379,
-    "stars_lost_share": 0.014806378132118452,
-    "avg_lift_if_fixed": 0.017783857729138167,
+    "share_of_negative": 0.022277227722772276,
+    "prev_share": 0.02694610778443114,
+    "change_pts": -0.004668880061658862,
+    "stars_lost_share": 0.0152046783625731,
+    "avg_lift_if_fixed": 0.018245614035087718,
     "quotes": [
      {
       "text": "This app doesn't work properly. it always shows 'SESSION EXPIRED. YOU ARE UNAUTHORISED. going back in 2seconds'. No location is suggested in the search.",
@@ -1163,49 +1156,15 @@
     ]
    },
    {
-    "id": "safety",
-    "label": "Safety concern",
-    "owner": "service",
-    "neg_reviews": 11,
-    "share_of_negative": 0.026570048309178744,
-    "prev_share": 0.00906344410876133,
-    "change_pts": 0.017506604200417414,
-    "stars_lost_share": 0.01376233864844343,
-    "avg_lift_if_fixed": 0.01652986776105791,
-    "quotes": [
-     {
-      "text": "drivers and management are extremely rude and they talk in an inappropriate and disrespectful manner. Drivers shout during the conversation. Such behavior is unacceptable and that makes feel very uncomfortable and unsafe",
-      "score": 1,
-      "date": "2026-06-13",
-      "version": "12.13.2",
-      "thumbs": 1
-     },
-     {
-      "text": "pathetic service, today a cab driver ran without picking me up and a girl. Think of women safety if drivers are doing this to us. There's no resolution if someone does something like this.",
-      "score": 1,
-      "date": "2026-11-11",
-      "version": NaN,
-      "thumbs": 0
-     },
-     {
-      "text": "Too much pop up notification, which won't close easily. even you close the app and restart again it will show pop up notification nothing to display but no close option. frustrating experience. If someone needs to use SOS button, he/she can not use in timely manner due to useless notification pop ups",
-      "score": 2,
-      "date": "2026-09-09",
-      "version": NaN,
-      "thumbs": 0
-     }
-    ]
-   },
-   {
     "id": "no_feedback_channel",
     "label": "No in-app way to give feedback / complaints ignored",
     "owner": "product",
     "neg_reviews": 8,
-    "share_of_negative": 0.01932367149758454,
+    "share_of_negative": 0.019801980198019802,
     "prev_share": 0.0,
-    "change_pts": 0.01932367149758454,
-    "stars_lost_share": 0.013097949886104784,
-    "avg_lift_if_fixed": 0.01573187414500684,
+    "change_pts": 0.019801980198019802,
+    "stars_lost_share": 0.013450292397660818,
+    "avg_lift_if_fixed": 0.016140350877192983,
     "quotes": [
      {
       "text": "You can't even write in built in feedback text box. full of bugs.",
@@ -1231,35 +1190,35 @@
     ]
    },
    {
-    "id": "driver_contact",
-    "label": "Calling / chatting with driver",
-    "owner": "app",
-    "neg_reviews": 5,
-    "share_of_negative": 0.012077294685990338,
-    "prev_share": 0.021148036253776436,
-    "change_pts": -0.009070741567786098,
-    "stars_lost_share": 0.008731966590736521,
-    "avg_lift_if_fixed": 0.010487916096671226,
+    "id": "safety",
+    "label": "Safety concern",
+    "owner": "service",
+    "neg_reviews": 10,
+    "share_of_negative": 0.024752475247524754,
+    "prev_share": 0.011976047904191617,
+    "change_pts": 0.012776427343333136,
+    "stars_lost_share": 0.01296296296296296,
+    "avg_lift_if_fixed": 0.015555555555555553,
     "quotes": [
      {
-      "text": "I'm getting calling permission is disabled as per company policy",
+      "text": "drivers and management are extremely rude and they talk in an inappropriate and disrespectful manner. Drivers shout during the conversation. Such behavior is unacceptable and that makes feel very uncomfortable and unsafe",
       "score": 1,
-      "date": "2026-08-19",
-      "version": "12.17.0",
+      "date": "2026-06-13",
+      "version": "12.13.2",
       "thumbs": 1
      },
      {
-      "text": "mobile number is not visible once cab is booked, I can not see latest notification, since seems like notification stack full and never notification can not be shown. for every button click it is asking for policy acceptance, which is very unprofessional. overall user experience is very bad. many bugs and a lot of improvement required. completely unhappy with incorrect app functioning",
+      "text": "pathetic service, today a cab driver ran without picking me up and a girl. Think of women safety if drivers are doing this to us. There's no resolution if someone does something like this.",
       "score": 1,
-      "date": "2026-10-05",
-      "version": "12.19.0",
+      "date": "2026-11-11",
+      "version": NaN,
       "thumbs": 0
      },
      {
-      "text": "The driver's voice is not audible neither our voice is audible to the driver.",
-      "score": 1,
-      "date": "2026-05-25",
-      "version": "12.12.3",
+      "text": "Too much pop up notification, which won't close easily. even you close the app and restart again it will show pop up notification nothing to display but no close option. frustrating experience. If someone needs to use SOS button, he/she can not use in timely manner due to useless notification pop ups",
+      "score": 2,
+      "date": "2026-09-09",
+      "version": NaN,
       "thumbs": 0
      }
     ]
@@ -1269,11 +1228,11 @@
     "label": "Driver behaviour",
     "owner": "service",
     "neg_reviews": 5,
-    "share_of_negative": 0.012077294685990338,
-    "prev_share": 0.0030211480362537764,
-    "change_pts": 0.00905614664973656,
-    "stars_lost_share": 0.007023538344722855,
-    "avg_lift_if_fixed": 0.0084359325125399,
+    "share_of_negative": 0.012376237623762377,
+    "prev_share": 0.0029940119760479044,
+    "change_pts": 0.009382225647714473,
+    "stars_lost_share": 0.007212475633528264,
+    "avg_lift_if_fixed": 0.008654970760233917,
     "quotes": [
      {
       "text": "drivers and management are extremely rude and they talk in an inappropriate and disrespectful manner. Drivers shout during the conversation. Such behavior is unacceptable and that makes feel very uncomfortable and unsafe",
@@ -1297,16 +1256,43 @@
       "thumbs": 0
      }
     ]
+   },
+   {
+    "id": "driver_contact",
+    "label": "Calling / chatting with driver",
+    "owner": "app",
+    "neg_reviews": 4,
+    "share_of_negative": 0.009900990099009901,
+    "prev_share": 0.023952095808383235,
+    "change_pts": -0.014051105709373334,
+    "stars_lost_share": 0.006627680311890837,
+    "avg_lift_if_fixed": 0.007953216374269005,
+    "quotes": [
+     {
+      "text": "I'm getting calling permission is disabled as per company policy",
+      "score": 1,
+      "date": "2026-08-19",
+      "version": "12.17.0",
+      "thumbs": 1
+     },
+     {
+      "text": "mobile number is not visible once cab is booked, I can not see latest notification, since seems like notification stack full and never notification can not be shown. for every button click it is asking for policy acceptance, which is very unprofessional. overall user experience is very bad. many bugs and a lot of improvement required. completely unhappy with incorrect app functioning",
+      "score": 1,
+      "date": "2026-10-05",
+      "version": "12.19.0",
+      "thumbs": 0
+     }
+    ]
    }
   ]
  },
  "monthly": [
   {
    "month": "2023-11",
-   "reviews": 128,
-   "avg": 3.8125,
-   "neg_share": 0.2656,
-   "reply_rate": 0.9766
+   "reviews": 73,
+   "avg": 3.7397,
+   "neg_share": 0.2877,
+   "reply_rate": 0.9726
   },
   {
    "month": "2023-12",
@@ -1555,31 +1541,20 @@
   },
   {
    "month": "2026-11",
-   "reviews": 85,
-   "avg": 3.6941,
-   "neg_share": 0.3059,
+   "reviews": 119,
+   "avg": 3.7983,
+   "neg_share": 0.2857,
    "reply_rate": 0.0
   }
  ],
  "versions": [
   {
-   "minor": "12.6",
-   "reviews": 52,
-   "avg": 3.75,
-   "neg_share": 0.2885,
-   "first_seen": "2025-11-14",
-   "rising_themes": []
-  },
-  {
    "minor": "12.7",
-   "reviews": 131,
-   "avg": 3.5878,
-   "neg_share": 0.3435,
-   "first_seen": "2025-11-20",
-   "rising_themes": [
-    "Helpdesk / support unreachable",
-    "Slow / loading / freezes"
-   ]
+   "reviews": 129,
+   "avg": 3.6202,
+   "neg_share": 0.3333,
+   "first_seen": "2025-11-22",
+   "rising_themes": []
   },
   {
    "minor": "12.8",
@@ -1588,8 +1563,7 @@
    "neg_share": 0.2751,
    "first_seen": "2025-12-15",
    "rising_themes": [
-    "General service complaint (unspecific)",
-    "Login / OTP not received"
+    "General service complaint (unspecific)"
    ]
   },
   {
@@ -1690,9 +1664,9 @@
   },
   {
    "minor": "12.18",
-   "reviews": 161,
-   "avg": 3.9752,
-   "neg_share": 0.2422,
+   "reviews": 162,
+   "avg": 3.9568,
+   "neg_share": 0.2469,
    "first_seen": "2026-08-22",
    "rising_themes": [
     "Cab late / not assigned / no-show by vendor",
@@ -1706,8 +1680,8 @@
    "neg_share": 0.3145,
    "first_seen": "2026-09-21",
    "rising_themes": [
-    "New UI / update made it worse",
-    "Crashes / won't open / blank screen"
+    "Crashes / won't open / blank screen",
+    "New UI / update made it worse"
    ]
   },
   {
@@ -1722,9 +1696,9 @@
   },
   {
    "minor": "12.21",
-   "reviews": 60,
-   "avg": 3.8333,
-   "neg_share": 0.2833,
+   "reviews": 64,
+   "avg": 3.8594,
+   "neg_share": 0.2812,
    "first_seen": "2026-10-23",
    "rising_themes": [
     "Live tracking / ETA inaccurate",
@@ -1796,10 +1770,10 @@
    },
    {
     "quarter": "2026Q4",
-    "reply_rate": 0.0033
+    "reply_rate": 0.003
    }
   ],
-  "recent_negative_reply_rate": 0.00546448087431694,
+  "recent_negative_reply_rate": 0.005714285714285714,
   "last_reply": "2026-10-06"
  },
  "prompt_complaints": {
@@ -1837,8 +1811,8 @@
   ]
  },
  "mismatched_stars": {
-  "count": 19,
-  "of": 1011
+  "count": 17,
+  "of": 985
  },
  "owners": {
   "integrity_block": "app",
